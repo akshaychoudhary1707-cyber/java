@@ -33,5 +33,6 @@ public class adding_2_matrix {
             }
             System.out.println();
         }
+        sc.close();
     }
 }
